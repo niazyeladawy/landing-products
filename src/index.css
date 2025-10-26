@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Work Sans", ui-sans-serif, system-ui;
+    --color-light: #EEF4F9;
+    --color-light30: rgb(91 97 80);
+    --color-gray: #7A7777;
+
+}
+
+body {
+    font-family: var(--font-sans);
+
+
+}
+
+@utility figma-container {
+    @apply px-[25px] lg:px-[135px] w-full mx-auto;
+}
+
+
+
+
+
+.image-not-selectable {
+    -webkit-user-drag: none;
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
